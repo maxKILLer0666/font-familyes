@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+@font-face{
+  font-family: "AnotherFont";
+  src: url(./static/PlaywriteNZBasic-Regular.ttf);
+  src: url(./static/PlaywriteNZBasic-Light.ttf);
+  src: url(./static/PlaywriteNZBasic-ExtraLight.ttf);
+  src: url(./static/PlaywriteNZBasic-Thin.ttf);
+}
+
+.sn-pro-fontfamily{
+  font-family: "SN Pro", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.AnotherFont{
+  font-family: "AnotherFont";
+  font-optical-sizing: auto;
+  font-weight: 0;
+  font-style: italic;
+}
